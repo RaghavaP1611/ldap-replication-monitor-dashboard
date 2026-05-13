@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "name": "ldap-server-01",
+      "data": [
+        {
+          "replica_id": "101",
+          "replica_root": "dc=example,dc=com",
+          "maxcsn": "1234567890abcdef",
+          "agmts_status": [
+            {
+              "replica": ["ldap-server-02"],
+              "replication-lag-time": ["00:03:12"],
+              "last-update-status": ["Error (0) Replica acquired successfully"],
+              "last-update-start": ["2026-05-13 10:00:00"],
+              "last-update-end": ["2026-05-13 10:03:12"],
+              "replication-status": ["In Synchronization"],
+              "replica-enabled": ["on"]
+            },
+            {
+              "replica": ["ldap-server-03"],
+              "replication-lag-time": ["00:18:45"],
+              "last-update-status": ["Error (1) Replication delayed"],
+              "last-update-start": ["2026-05-13 09:45:00"],
+              "last-update-end": ["2026-05-13 10:03:45"],
+              "replication-status": ["Delayed"],
+              "replica-enabled": ["on"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
